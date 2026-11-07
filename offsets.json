@@ -43,6 +43,7 @@
       "FieldOfView": 296,
       "Position": 228,
       "Rotation": 192,
+      "ViewportInt16": 644,
       "ViewportSize": 708
     },
     "CharacterMesh": {
