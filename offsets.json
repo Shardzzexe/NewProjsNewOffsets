@@ -274,13 +274,13 @@
     "Primitive": {
       "AssemblyAngularVelocity": 236,
       "AssemblyLinearVelocity": 224,
-      "CFrame": 52,
+      "CFrame": 248,
       "Material": 598,
       "Orientation": 52,
       "Part": 544,
       "Position": 212,
       "PrimitiveFlags": 446,
-      "Rotation": 52,
+      "Rotation": 176,
       "Size": 452
     },
     "PrimitiveFlags": {
