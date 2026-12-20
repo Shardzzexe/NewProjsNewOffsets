@@ -3,8 +3,8 @@
     "dumper": "roblox-dumper 3.6",
     "author": "Jonah (jonahw on Discord)",
     "github": "https://git.jonah.cool/jonah/roblox-dumper",
-    "roblox_version": "version-a6be0dc9d0dd480e",
-    "total_offsets": 318
+    "roblox_version": "version-70bb79661b974de9",
+    "total_offsets": 317
   },
   "offsets": {
     "AirProperties": {
@@ -35,7 +35,7 @@
       "Threshold": 168
     },
     "CachedItem": {
-      "FileMeshData": 40
+      "FileMeshData": 64
     },
     "Camera": {
       "CFrame": 192,
@@ -43,8 +43,7 @@
       "FieldOfView": 296,
       "Position": 228,
       "Rotation": 192,
-      "ViewportSize": 708,
-      "ViewportInt16": 644
+      "ViewportSize": 708
     },
     "CharacterMesh": {
       "BaseTextureId": 176,
@@ -60,23 +59,23 @@
       "PropertyDescriptors": 64
     },
     "Creator": {
-      "MapEnd": 142140512,
-      "MapStart": 142140504
+      "MapEnd": 145352352,
+      "MapStart": 145352344
     },
     "DataModel": {
-      "CreatorId": 400,
-      "GameId": 408,
-      "GameLoaded": 1464,
+      "CreatorId": 408,
+      "GameId": 416,
+      "GameLoaded": 1512,
       "JobId": 264,
-      "PlaceId": 416,
-      "ServerIP": 1440,
+      "PlaceId": 424,
+      "ServerIP": 1488,
       "Workspace": 360
     },
     "Descriptor": {
       "Name": 8
     },
     "FakeDataModel": {
-      "Pointer": 150501000,
+      "Pointer": 162656680,
       "RealDataModel": 504
     },
     "FileMeshData": {
@@ -88,21 +87,21 @@
       "VerticesEnd": 8
     },
     "Fire": {
-      "FireProximityPrompt": 56465664
+      "FireProximityPrompt": 57566272
     },
     "FunctionDescriptor": {
       "Function": 128
     },
     "Functions": {
-      "FindPartOnRay": 18446605558931501072,
-      "FindPartOnRayWithIgnoreList": 18446605558931501520,
-      "FindPartOnRayWithWhitelist": 18446605558933430768,
-      "FireServer": 18446605558933104640,
-      "Print": 29983296,
-      "Raycast": 18446605558933433456,
-      "SetParent": 13556960,
-      "SetParentInternal": 30292944,
-      "Shapecast": 18446605558932799008
+      "FindPartOnRay": 18446605388946453840,
+      "FindPartOnRayWithIgnoreList": 18446605388946454288,
+      "FindPartOnRayWithWhitelist": 18446605388948583792,
+      "FireServer": 18446605388949039888,
+      "Print": 30733280,
+      "Raycast": 18446605388948580336,
+      "SetParent": 14715376,
+      "SetParentInternal": 31045584,
+      "Shapecast": 18446605388947815968
     },
     "GuiBase2D": {
       "AbsolutePosition": 240,
@@ -133,15 +132,14 @@
     },
     "Highlight": {
       "Adornee": 160,
-      "DepthMode": 200,
-      "Enabled": 220,
+      "DepthMode": 131,
       "FillColor": 176,
       "FillTransparency": 204,
       "OutlineColor": 188,
       "OutlineTransparency": 212
     },
     "HopperBin": {
-      "BinType": 1112
+      "BinType": 1120
     },
     "Humanoid": {
       "AutoJumpEnabled": 460,
@@ -188,26 +186,26 @@
     "Lighting": {
       "Ambient": 184,
       "Atmosphere": 456,
-      "Brightness": 256,
+      "Brightness": 260,
       "ClockTime": 176,
       "ColorShift_Bottom": 196,
       "ColorShift_Top": 208,
-      "EnvironmentDiffuseScale": 260,
-      "EnvironmentSpecularScale": 264,
-      "ExposureCompensation": 268,
+      "EnvironmentDiffuseScale": 264,
+      "EnvironmentSpecularScale": 268,
+      "ExposureCompensation": 272,
       "FogColor": 220,
-      "FogEnd": 276,
-      "FogStart": 280,
+      "FogEnd": 280,
+      "FogStart": 284,
       "OutdoorAmbient": 232,
-      "ShadowSoftness": 296,
+      "ShadowSoftness": 300,
       "Sky": 440
     },
     "LightingParameters": {
-      "GeographicLatitude": 284,
+      "GeographicLatitude": 288,
       "LightColor": 332,
       "LightDirection": 344,
       "SkyAmbient": 320,
-      "SkyAmbient2": 288,
+      "SkyAmbient2": 292,
       "Source": 356,
       "TrueMoonPosition": 372,
       "TrueSunPosition": 360
@@ -216,7 +214,7 @@
       "MemEnforcedLRUCache": 32
     },
     "LruNode": {
-      "CachedItem": 56,
+      "CachedItem": 64,
       "MeshId": 16,
       "Next": 0
     },
@@ -254,8 +252,8 @@
       "TextureId": 832
     },
     "Model": {
-      "PrimaryPart": 584,
-      "Scale": 308
+      "PrimaryPart": 600,
+      "Scale": 324
     },
     "ModuleScript": {
       "IsRobloxScript": 304
@@ -264,14 +262,14 @@
       "InputObject": 232
     },
     "Player": {
-      "AccountAge": 900,
+      "AccountAge": 916,
       "DisplayName": 288,
-      "HealthDisplayDistance": 960,
-      "LocaleId": 1888,
-      "ModelInstance": 704,
-      "NameDisplayDistance": 976,
-      "Team": 768,
-      "TeamColor": 984,
+      "HealthDisplayDistance": 976,
+      "LocaleId": 1936,
+      "ModelInstance": 720,
+      "NameDisplayDistance": 992,
+      "Team": 784,
+      "TeamColor": 1004,
       "UserId": 184
     },
     "Players": {
@@ -301,12 +299,12 @@
     },
     "ProximityPrompt": {
       "ActionText": 152,
-      "Enabled": 286,
-      "HoldDuration": 264,
-      "KeyboardKeyCode": 268,
-      "MaxActivationDistance": 272,
-      "ObjectText": 184,
-      "RequiresLineOfSight": 287
+      "Enabled": 318,
+      "HoldDuration": 296,
+      "KeyboardKeyCode": 300,
+      "MaxActivationDistance": 304,
+      "ObjectText": 216,
+      "RequiresLineOfSight": 319
     },
     "RenderView": {
       "DeviceD3D11": 16,
@@ -314,7 +312,7 @@
       "SkyboxValid": 653
     },
     "ScriptContext": {
-      "RequireBypass": 2608
+      "RequireBypass": 3040
     },
     "Seat": {
       "Occupant": 512
@@ -343,7 +341,7 @@
       "JobEnd": 208,
       "JobName": 24,
       "JobStart": 200,
-      "Pointer": 150043224
+      "Pointer": 162195768
     },
     "Team": {
       "TeamColor": 160
@@ -359,59 +357,59 @@
     },
     "TextButton": {
       "AutoButtonColor": 1708,
-      "ContentText": 2632,
-      "LineHeight": 2912,
-      "LocalizedText": 2632,
-      "MaxVisibleGraphemes": 3452,
+      "ContentText": 2640,
+      "LineHeight": 2920,
+      "LocalizedText": 2640,
+      "MaxVisibleGraphemes": 3460,
       "Modal": 1709,
-      "RichText": 3166,
+      "RichText": 3174,
       "Selected": 1710,
-      "Text": 2632,
-      "TextColor3": 3424,
-      "TextDirection": 3072,
-      "TextScaled": 2609,
-      "TextSize": 3460,
-      "TextStrokeColor3": 3436,
-      "TextStrokeTransparency": 3464,
-      "TextTransparency": 3468,
-      "TextTruncate": 3472,
-      "TextWrapped": 3160,
-      "TextXAlignment": 3476,
-      "TextYAlignment": 2984
+      "Text": 2640,
+      "TextColor3": 3432,
+      "TextDirection": 3080,
+      "TextScaled": 3166,
+      "TextSize": 3468,
+      "TextStrokeColor3": 3444,
+      "TextStrokeTransparency": 3472,
+      "TextTransparency": 3476,
+      "TextTruncate": 3480,
+      "TextWrapped": 3168,
+      "TextXAlignment": 3484,
+      "TextYAlignment": 2992
     },
     "TextLabel": {
-      "ContentText": 1992,
-      "LineHeight": 2272,
-      "LocalizedText": 1992,
-      "MaxVisibleGraphemes": 2812,
-      "RichText": 2526,
-      "Text": 1992,
-      "TextColor3": 2784,
-      "TextDirection": 2432,
-      "TextScaled": 2518,
-      "TextSize": 2820,
-      "TextStrokeColor3": 2796,
-      "TextStrokeTransparency": 2824,
-      "TextTransparency": 2828,
-      "TextTruncate": 2832,
-      "TextWrapped": 2520,
-      "TextXAlignment": 2836,
-      "TextYAlignment": 2344
+      "ContentText": 2000,
+      "LineHeight": 2280,
+      "LocalizedText": 2000,
+      "MaxVisibleGraphemes": 2820,
+      "RichText": 2534,
+      "Text": 2000,
+      "TextColor3": 2792,
+      "TextDirection": 2440,
+      "TextScaled": 2526,
+      "TextSize": 2828,
+      "TextStrokeColor3": 2804,
+      "TextStrokeTransparency": 2832,
+      "TextTransparency": 2836,
+      "TextTruncate": 2840,
+      "TextWrapped": 2528,
+      "TextXAlignment": 2844,
+      "TextYAlignment": 2352
     },
     "Tool": {
-      "CanBeDropped": 1192,
-      "Enabled": 1193,
-      "Grip": 1144,
-      "GripForward": 1168,
-      "GripPos": 1180,
-      "GripRight": 1144,
-      "GripUp": 1156,
-      "ManualActivationOnly": 1194,
-      "RequiresHandle": 1195,
-      "Tooltip": 1112
+      "CanBeDropped": 1200,
+      "Enabled": 1201,
+      "Grip": 1152,
+      "GripForward": 1176,
+      "GripPos": 1188,
+      "GripRight": 1152,
+      "GripUp": 1164,
+      "ManualActivationOnly": 1202,
+      "RequiresHandle": 1203,
+      "Tooltip": 1120
     },
     "Types": {
-      "AllTypes": 149929768
+      "AllTypes": 162082344
     },
     "Value": {
       "Value": 160
@@ -427,20 +425,20 @@
     "VisualEngine": {
       "Dimensions": 2832,
       "FakeDataModel": 2800,
-      "Pointer": 144733464,
+      "Pointer": 147945528,
       "RenderView": 3152,
       "ViewMatrix": 432
     },
     "Workspace": {
-      "CurrentCamera": 1192,
-      "ReadOnlyGravity": 2552,
-      "World": 1032
+      "CurrentCamera": 1200,
+      "ReadOnlyGravity": 2560,
+      "World": 1040
     },
     "World": {
-      "AirProperties": 552,
-      "Gravity": 528,
-      "Primitives": 664,
-      "WorldSteps": 2160
+      "AirProperties": 688,
+      "Gravity": 664,
+      "Primitives": 800,
+      "WorldSteps": 2296
     }
   },
   "enums": {
