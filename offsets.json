@@ -43,7 +43,9 @@
       "FieldOfView": 296,
       "Position": 228,
       "Rotation": 192,
-      "ViewportSize": 708
+      "ViewportSize": 708,
+      "ViewportInt16": 644,
+      "Viewport": 644
     },
     "CharacterMesh": {
       "BaseTextureId": 176,
