@@ -416,6 +416,21 @@
       "Gravity": 664,
       "Primitives": 800,
       "WorldSteps": 2296
+    },
+    "Primitive": {
+      "Anchored": 352,
+      "AssemblyAngularVelocity": 236,
+      "AssemblyLinearVelocity": 224,
+      "CFrame": 176,
+      "Flags": 446,
+      "Material": 598,
+      "Orientation": 176,
+      "Owner": 544,
+      "Part": 544,
+      "Position": 212,
+      "PrimitiveFlags": 446,
+      "Rotation": 176,
+      "Size": 452
     }
   },
   "enums": {
