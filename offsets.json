@@ -3,8 +3,8 @@
     "dumper": "roblox-dumper 3.6",
     "author": "Jonah (jonahw on Discord)",
     "github": "https://git.jonah.cool/jonah/roblox-dumper",
-    "roblox_version": "version-70bb79661b974de9",
-    "total_offsets": 317
+    "roblox_version": "version-c1f9d027352b4852",
+    "total_offsets": 296
   },
   "offsets": {
     "AirProperties": {
@@ -20,14 +20,7 @@
       "Offset": 196
     },
     "BasePart": {
-      "CastShadow": 288,
-      "Color3": 284,
-      "Locked": 289,
-      "Massless": 290,
-      "Primitive": 376,
-      "Reflectance": 244,
-      "Shape": 448,
-      "Transparency": 280
+      "Primitive": 376
     },
     "BloomEffect": {
       "Intensity": 160,
@@ -43,9 +36,9 @@
       "FieldOfView": 296,
       "Position": 228,
       "Rotation": 192,
-      "ViewportSize": 708,
+      "Viewport": 644,
       "ViewportInt16": 644,
-      "Viewport": 644
+      "ViewportSize": 708
     },
     "CharacterMesh": {
       "BaseTextureId": 176,
@@ -61,8 +54,8 @@
       "PropertyDescriptors": 64
     },
     "Creator": {
-      "MapEnd": 145352352,
-      "MapStart": 145352344
+      "MapEnd": 146858688,
+      "MapStart": 146858680
     },
     "DataModel": {
       "CreatorId": 408,
@@ -77,7 +70,7 @@
       "Name": 8
     },
     "FakeDataModel": {
-      "Pointer": 162656680,
+      "Pointer": 155243888,
       "RealDataModel": 504
     },
     "FileMeshData": {
@@ -89,21 +82,21 @@
       "VerticesEnd": 8
     },
     "Fire": {
-      "FireProximityPrompt": 57566272
+      "FireProximityPrompt": 62241808
     },
     "FunctionDescriptor": {
       "Function": 128
     },
     "Functions": {
-      "FindPartOnRay": 18446605388946453840,
-      "FindPartOnRayWithIgnoreList": 18446605388946454288,
-      "FindPartOnRayWithWhitelist": 18446605388948583792,
-      "FireServer": 18446605388949039888,
-      "Print": 30733280,
-      "Raycast": 18446605388948580336,
-      "SetParent": 14715376,
-      "SetParentInternal": 31045584,
-      "Shapecast": 18446605388947815968
+      "FindPartOnRay": 18446605729860758288,
+      "FindPartOnRayWithIgnoreList": 18446605729860758736,
+      "FindPartOnRayWithWhitelist": 18446605729861478768,
+      "FireServer": 18446605729862996032,
+      "Print": 31094368,
+      "Raycast": 18446605729861476848,
+      "SetParent": 10988496,
+      "SetParentInternal": 31430016,
+      "Shapecast": 18446605729862130464
     },
     "GuiBase2D": {
       "AbsolutePosition": 240,
@@ -277,24 +270,6 @@
     "Players": {
       "LocalPlayer": 280
     },
-    "Primitive": {
-      "AssemblyAngularVelocity": 236,
-      "AssemblyLinearVelocity": 224,
-      "CFrame": 176,
-      "Material": 598,
-      "Orientation": 176,
-      "Part": 544,
-      "Position": 212,
-      "PrimitiveFlags": 446,
-      "Rotation": 176,
-      "Size": 452
-    },
-    "PrimitiveFlags": {
-      "Anchored": 2,
-      "CanCollide": 8,
-      "CanQuery": 32,
-      "CanTouch": 16
-    },
     "PropertyDescriptor": {
       "GetSetImpl": 184,
       "TType": 112
@@ -314,7 +289,7 @@
       "SkyboxValid": 653
     },
     "ScriptContext": {
-      "RequireBypass": 3040
+      "RequireBypass": 2904
     },
     "Seat": {
       "Occupant": 512
@@ -343,19 +318,19 @@
       "JobEnd": 208,
       "JobName": 24,
       "JobStart": 200,
-      "Pointer": 162195768
+      "Pointer": 154786280
     },
     "Team": {
       "TeamColor": 160
     },
     "Terrain": {
-      "GrassLength": 472,
-      "MaterialColors": 632,
-      "WaterColor": 456,
-      "WaterReflectance": 480,
-      "WaterTransparency": 484,
-      "WaterWaveSize": 488,
-      "WaterWaveSpeed": 492
+      "GrassLength": 536,
+      "MaterialColors": 696,
+      "WaterColor": 520,
+      "WaterReflectance": 544,
+      "WaterTransparency": 548,
+      "WaterWaveSize": 552,
+      "WaterWaveSpeed": 556
     },
     "TextButton": {
       "AutoButtonColor": 1708,
@@ -411,30 +386,30 @@
       "Tooltip": 1120
     },
     "Types": {
-      "AllTypes": 162082344
+      "AllTypes": 154665576
     },
     "Value": {
       "Value": 160
     },
     "VehicleSeat": {
-      "MaxSpeed": 528,
+      "MaxSpeed": 520,
       "Occupant": 496,
-      "SteerFloat": 532,
-      "ThrottleFloat": 536,
-      "Torque": 540,
-      "TurnSpeed": 544
+      "SteerFloat": 524,
+      "ThrottleFloat": 528,
+      "Torque": 532,
+      "TurnSpeed": 536
     },
     "VisualEngine": {
       "Dimensions": 2832,
       "FakeDataModel": 2800,
-      "Pointer": 147945528,
+      "Pointer": 149452920,
       "RenderView": 3152,
       "ViewMatrix": 432
     },
     "Workspace": {
-      "CurrentCamera": 1200,
-      "ReadOnlyGravity": 2560,
-      "World": 1040
+      "CurrentCamera": 1232,
+      "ReadOnlyGravity": 2600,
+      "World": 1072
     },
     "World": {
       "AirProperties": 688,
