@@ -409,7 +409,7 @@
       "Primitives": 800,
       "WorldSteps": 2296
     },
-    {
+    "Primitive": {
       "AssemblyAngularVelocity": 236,
       "AssemblyLinearVelocity": 224,
       "CFrame": 176,
