@@ -3,8 +3,8 @@
     "dumper": "roblox-dumper 3.6",
     "author": "Jonah (jonahw on Discord)",
     "github": "https://git.jonah.cool/jonah/roblox-dumper",
-    "roblox_version": "version-c1f9d027352b4852",
-    "total_offsets": 296
+    "roblox_version": "version-dad5a61e875c45b3",
+    "total_offsets": 294
   },
   "offsets": {
     "AirProperties": {
@@ -36,8 +36,6 @@
       "FieldOfView": 296,
       "Position": 228,
       "Rotation": 192,
-      "Viewport": 644,
-      "ViewportInt16": 644,
       "ViewportSize": 708
     },
     "CharacterMesh": {
@@ -54,8 +52,8 @@
       "PropertyDescriptors": 64
     },
     "Creator": {
-      "MapEnd": 146858688,
-      "MapStart": 146858680
+      "MapEnd": 146867008,
+      "MapStart": 146867000
     },
     "DataModel": {
       "CreatorId": 408,
@@ -70,7 +68,7 @@
       "Name": 8
     },
     "FakeDataModel": {
-      "Pointer": 155243888,
+      "Pointer": 155252272,
       "RealDataModel": 504
     },
     "FileMeshData": {
@@ -82,21 +80,21 @@
       "VerticesEnd": 8
     },
     "Fire": {
-      "FireProximityPrompt": 62241808
+      "FireProximityPrompt": 62248064
     },
     "FunctionDescriptor": {
       "Function": 128
     },
     "Functions": {
-      "FindPartOnRay": 18446605729860758288,
-      "FindPartOnRayWithIgnoreList": 18446605729860758736,
-      "FindPartOnRayWithWhitelist": 18446605729861478768,
-      "FireServer": 18446605729862996032,
-      "Print": 31094368,
-      "Raycast": 18446605729861476848,
-      "SetParent": 10988496,
-      "SetParentInternal": 31430016,
-      "Shapecast": 18446605729862130464
+      "FindPartOnRay": 18446606072566852368,
+      "FindPartOnRayWithIgnoreList": 18446606072566852816,
+      "FindPartOnRayWithWhitelist": 18446606072567638384,
+      "FireServer": 18446606072569155312,
+      "Print": 31096080,
+      "Raycast": 18446606072567636464,
+      "SetParent": 10988700,
+      "SetParentInternal": 31431728,
+      "Shapecast": 18446606072568290080
     },
     "GuiBase2D": {
       "AbsolutePosition": 240,
@@ -167,9 +165,6 @@
     "ICreator": {
       "Create": 0
     },
-    "InputObject": {
-      "MousePosition": 212
-    },
     "Instance": {
       "ChildrenEnd": 8,
       "ChildrenStart": 112,
@@ -214,27 +209,27 @@
       "Next": 0
     },
     "MaterialColors": {
-      "Asphalt": 144,
-      "Basalt": 135,
-      "Brick": 111,
-      "Cobblestone": 147,
-      "Concrete": 108,
-      "CrackedLava": 141,
-      "Glacier": 123,
-      "Grass": 102,
-      "Ground": 138,
-      "Ice": 150,
-      "LeafyGrass": 153,
-      "Limestone": 159,
-      "Mud": 132,
-      "Pavement": 162,
-      "Rock": 120,
-      "Salt": 156,
-      "Sand": 114,
-      "Sandstone": 129,
-      "Slate": 105,
-      "Snow": 126,
-      "WoodPlanks": 117
+      "Asphalt": 48,
+      "Basalt": 39,
+      "Brick": 15,
+      "Cobblestone": 51,
+      "Concrete": 12,
+      "CrackedLava": 45,
+      "Glacier": 27,
+      "Grass": 6,
+      "Ground": 42,
+      "Ice": 54,
+      "LeafyGrass": 57,
+      "Limestone": 63,
+      "Mud": 36,
+      "Pavement": 66,
+      "Rock": 24,
+      "Salt": 60,
+      "Sand": 18,
+      "Sandstone": 33,
+      "Slate": 9,
+      "Snow": 30,
+      "WoodPlanks": 21
     },
     "MemEnforcedLRUCache": {
       "Head": 8
@@ -252,9 +247,6 @@
     },
     "ModuleScript": {
       "IsRobloxScript": 304
-    },
-    "MouseService": {
-      "InputObject": 232
     },
     "Player": {
       "AccountAge": 916,
@@ -318,14 +310,14 @@
       "JobEnd": 208,
       "JobName": 24,
       "JobStart": 200,
-      "Pointer": 154786280
+      "Pointer": 154794632
     },
     "Team": {
       "TeamColor": 160
     },
     "Terrain": {
       "GrassLength": 536,
-      "MaterialColors": 696,
+      "MaterialColors": 1256,
       "WaterColor": 520,
       "WaterReflectance": 544,
       "WaterTransparency": 548,
@@ -344,7 +336,7 @@
       "Text": 2640,
       "TextColor3": 3432,
       "TextDirection": 3080,
-      "TextScaled": 3166,
+      "TextScaled": 2621,
       "TextSize": 3468,
       "TextStrokeColor3": 3444,
       "TextStrokeTransparency": 3472,
@@ -386,7 +378,7 @@
       "Tooltip": 1120
     },
     "Types": {
-      "AllTypes": 154665576
+      "AllTypes": 154673928
     },
     "Value": {
       "Value": 160
@@ -402,7 +394,7 @@
     "VisualEngine": {
       "Dimensions": 2832,
       "FakeDataModel": 2800,
-      "Pointer": 149452920,
+      "Pointer": 149461240,
       "RenderView": 3152,
       "ViewMatrix": 432
     },
@@ -416,21 +408,6 @@
       "Gravity": 664,
       "Primitives": 800,
       "WorldSteps": 2296
-    },
-    "Primitive": {
-      "Anchored": 352,
-      "AssemblyAngularVelocity": 236,
-      "AssemblyLinearVelocity": 224,
-      "CFrame": 176,
-      "Flags": 446,
-      "Material": 598,
-      "Orientation": 176,
-      "Owner": 544,
-      "Part": 544,
-      "Position": 212,
-      "PrimitiveFlags": 446,
-      "Rotation": 176,
-      "Size": 452
     }
   },
   "enums": {
